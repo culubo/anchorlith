@@ -1,15 +1,15 @@
 # AnchorLith
 
-A minimalist, text-forward productivity web app inspired by Notion/Obsidian UI.
+A calm, text-first productivity app for notes, todos, calendar and reminders, inspired by Notion and Obsidian.
 
-This is mainly for personal use, but I plan to deploy it so I can use it on multiple devices. 
+I built it around one idea: less friction creates more clarity.
 
 ## Features
 
 - **Today Page**: View your schedule and tasks for today
 - **Notes**: Markdown-enabled notes with split view editor
 - **Todos**: Task management with filters and inline creation
-- **Calendar**: Event management with list view
+- **Calendar**: Event management with list view and ICS import
 - **Reminders**: Time-based reminders
 - **Public Pages**: Shareable resume, portfolio, and links pages
 - **Settings**: Theme customization and data export
@@ -99,5 +99,3 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ## License
 
 AGPL-3.0
-
-<!-- Redeploy trigger -->
